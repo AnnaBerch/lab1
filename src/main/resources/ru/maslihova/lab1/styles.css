@@ -1,0 +1,55 @@
+.root {
+    -fx-background-color: #f4f6fb;
+    -fx-font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+    -fx-font-size: 14px;
+}
+
+.title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f2d54;
+}
+
+.subtitle {
+    -fx-text-fill: #7a86a8;
+    -fx-font-size: 12px;
+}
+
+.primary {
+    -fx-background-color: #3457d5;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 9 16 9 16;
+}
+
+.primary:hover {
+    -fx-background-color: #2843ad;
+}
+
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-padding: 16;
+    -fx-effect: dropshadow(gaussian, rgba(31, 45, 84, 0.10), 14, 0, 0, 4);
+}
+
+.card-title {
+    -fx-text-fill: #7a86a8;
+    -fx-font-size: 12px;
+}
+
+.result {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f2d54;
+}
+
+.error {
+    -fx-text-fill: #c0392b;
+    -fx-font-weight: bold;
+}
+
+.text-field, .combo-box {
+    -fx-background-radius: 8;
+}
